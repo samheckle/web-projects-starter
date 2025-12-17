@@ -1,0 +1,132 @@
+<html>
+
+<head>
+    <title>WE OUTCHEA!</title>
+    <!-- importing the font family used in the site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/duk3ols.css">
+
+    <!-- linking css and js files -->
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js"></script>
+</head>
+
+<body id="posts">
+    <div class="body-container">
+        <div class="navbar">
+            <a href="index.html">
+                <p>HOME</p>
+            </a>
+            <a href="about.html">
+                <p>ABOUT</p>
+            </a>
+            <a href="events.html">
+                <p>EVENTS</p>
+            </a>
+            <a href="posts.html">
+                <p>POST</p>
+            </a>
+        </div>
+
+        <div class="page-title" id="posts-header">
+            <h1>Sharing is Caring</h1>
+            <p class = "post-cap">BEEN TO ONE OF OUR EVENTS? TELL US ALL ABOUT IT!</p>
+            <p class="instruct">
+                ✎ post a review, even a picture, or leave some kind words ♡
+            </p>
+        </div>
+
+        <div id="myModal" class="modal">
+
+            <!-- Modal content -->
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="posts-modal" class="modal-spacing">
+                    <h1>OOOH SHARE THE DEETS!</h1>
+                    <p class="instruct"> but keep it PG!</p>
+                    
+                    <form method="POST" action="/upload" enctype="multipart/form-data">
+                        <div class="user-name">
+                            <br>
+                            <!-- label "for" attribute needs an associated "id" -->
+                            <label for="name">Type Your Name Here: </label>
+                            <input type="text" name="name" id="name">
+                        </div>
+                        <div class="file-upload">
+                            <label for="image" id="upload">Upload a file here:</label>
+                            <input type="file" name="image" id="image">
+                        </div>
+                        <div class="post-comment">
+                            <label for="comment">Add a comment</label>
+                            <textarea id="comm-texta" name="comment"></textarea>
+                        </div>
+                            <input id="subBtn" type="submit" value="make post ✎">
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="posts-content">
+            <button id="postBtn" class="modalBtn">post</button>
+            <div id="postContainer">
+
+                <div class="old-post postUpload">
+                    <p class="postName">Lola says:</p>
+                    <div class="postComment">
+                        <p>
+                            My friend recommended I attend one of their events. 
+                            So much funnnn, will dif be back ♡
+                        </p>
+                    </div>
+                    <div class="postLikes">
+                        <span class="likeBtn">♡</span>
+                        <span class="likeCount"> 0</span>
+                        <span> likes</span>
+                    </div>
+
+                </div>
+                
+                <div class="old-post postUpload">
+                    <p class="postName">Peter says:</p>
+                    <div class="postComment">
+                        <p>
+                            if you're seeing this you're loved 🥰
+                        </p>
+                    </div>
+                    <div class="postLikes">
+                        <span class="likeBtn">♡</span>
+                        <span class="likeCount"> 0</span>
+                        <span>likes</span>
+                    </div>
+
+                </div>
+
+                <div class="old-post postUpload">
+                    <p class="postName">Noah says:</p>
+                    <img src="imgs/dinner.jpg" class="dinner-pic" style="height: 150px;">
+                    <div class="postComment">
+                        <p>
+                            my friends and I went to the "comunity suppa" event
+                            took this pic! 😋
+                        </p>
+                    </div>
+                    <div class="postLikes">
+                        <span class="likeBtn">♡</span>
+                        <span class="likeCount"> 0</span>
+                        <span> likes</span>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+
+       
+    </div>
+</body>
+
+</html>

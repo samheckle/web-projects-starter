@@ -1,0 +1,178 @@
+<html>
+  <head>
+    <title>Project 5</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div id="nav-lft">
+        <a href="#about-container">ABOUT</a>
+        <a href="#events-container">EVENTS</a>
+      </div>
+
+      <div id="nav-rt">
+        <button type="button" class="openModal">Login</button>
+      </div>
+    </nav>
+
+    <main>
+      <div id="main-contents">
+        <h1>WE OUTCHEA</h1>
+        <p>BECAUSE WE ARE BETTER TOGETHER</p>
+        <span id="arrow">↓scroll down↓</span>
+      </div>
+
+      <div id="about-container">
+        <div id="about-lft">
+          <img src="imgs/aboutimg.jpg" />
+        </div>
+        <div id="about-rt">
+          <h2>Est. 2025</h2>
+          <p>
+            We Outchea celebrates and affirms that Black and Queer people are
+            present, visible, and deserving of space in our society. Our mission
+            is to create spaces, both literally and spiritually, where Black and
+            Queer individuals can breathe, build, and belong. We aim to
+            cultivate community through the arts, volunteering and education,
+            and outdoor exploration.
+          </p>
+        </div>
+      </div>
+      <div id="events-container">
+        <div id="events-title">
+          <h2>Upcoming Events</h2>
+        </div>
+        <div id="event-modules">
+          <div class="event-bill">
+            <div class="event-label">
+              <span>Jan. 20th</span>
+              <h3>Block Party</h3>
+              <p>
+                A casual outdoor gathering where neighbors can meet, share food,
+                and enjoy live music and games together.
+              </p>
+            </div>
+            <button>RSVP</button>
+          </div>
+          <div class="event-bill">
+            <div class="event-label">
+              <span>May 2nd</span>
+              <h3>Planting Day</h3>
+              <p>
+                As the weather gets warmer, learn about the importance and power
+                that goes into growing your own food.
+              </p>
+            </div>
+            <button>RSVP</button>
+          </div>
+          <div class="event-bill">
+            <div class="event-label">
+              <span>Jan 28th</span>
+              <h3>Movie Night</h3>
+              <p>
+                Come wind down and get cozy with We Outchea at our monthly movie
+                night.
+              </p>
+            </div>
+            <button>RSVP</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- sign-up modal -->
+    <div id="modalOverlay" class="hidden modal">
+      <div id="modal">
+        <div id="modal-content">
+          <!-- Close button MUST be type="button" -->
+          <button type="button" id="closeModal">x</button>
+
+          <!-- SIGN UP FORM -->
+          <div id="signup-section">
+            <div id="modal-header">
+              <h2>Sign Up</h2>
+              <p>Create an account to continue</p>
+            </div>
+
+            <div id="modal-form">
+              <form id="signupForm" action="/signup" method="POST">
+                <label for="signup-uname">Enter a username:</label>
+                <input
+                  type="text"
+                  id="signup-uname"
+                  name="username"
+                  placeholder="enter username"
+                  required
+                />
+
+                <label for="signup-pswd">Enter Password</label>
+                <input
+                  type="password"
+                  id="signup-pswd"
+                  name="password"
+                  placeholder="enter password"
+                  required
+                />
+
+                <label for="signup-pswdConfirm">Re-enter Password</label>
+                <input
+                  type="password"
+                  id="signup-pswdConfirm"
+                  name="pswdConfirm"
+                  placeholder="re-enter password"
+                  required
+                />
+
+                <input id="submitSignup" type="submit" value="Sign Up" />
+              </form>
+
+              <p class="toggle-text">
+                Already have an account?
+                <a href="#" id="showLogin">Log in here</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- LOGIN FORM -->
+          <div id="login-section" style="display: none">
+            <div id="modal-header">
+              <h2>Log In</h2>
+              <p>Welcome back!</p>
+            </div>
+
+            <div id="modal-form">
+              <form id="loginForm" action="/authenticate" method="POST">
+                <label for="login-uname">Username:</label>
+                <input
+                  type="text"
+                  id="login-uname"
+                  name="username"
+                  placeholder="enter username"
+                  required
+                />
+
+                <label for="login-pswd">Password:</label>
+                <input
+                  type="password"
+                  id="login-pswd"
+                  name="password"
+                  placeholder="enter password"
+                  required
+                />
+
+                <input id="submitLogin" type="submit" value="Log In" />
+              </form>
+
+              <p class="toggle-text">
+                Don't have an account?
+                <a href="#" id="showSignup">Sign up here</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

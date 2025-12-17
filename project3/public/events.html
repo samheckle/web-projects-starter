@@ -1,0 +1,181 @@
+<html>
+
+<head>
+     <meta name = "viewport" content = "width=device-width">
+    <title>WE OUTCHEA!</title>
+    <!-- importing the font family used in the site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/duk3ols.css">
+
+    <!-- linking css and js files -->
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js"></script>
+</head>
+
+<body id="events">
+    <div id="events-container">
+        <div class="navbar" id="event-nav">
+            <a href="index.html">
+                <p>HOME</p>
+            </a>
+            <a href="about.html">
+                <p>ABOUT</p>
+            </a>
+            <a href="events.html">
+                <p>EVENTS</p>
+            </a>
+            <a href="posts.html">
+                <p>POST</p>
+            </a>
+        </div>
+        <div id="events-section">
+            <div id="events-left">
+                <div id="pt-top">
+                    <h1 id="ep-title"> EVENTS</h1>
+                    <p>GET THE SCOOP ON OUR UPCOMING EVENTS</p>
+                    <p class="instruct">Scroll up to see all events</p>
+                </div>
+                <div id="pt-bottom">
+                    <div id="sug-section">
+                        <div id="suggestText">
+                            <p>
+                                Have a suggestion for a future event? <br>
+                                Tell us all about it
+                            </p>
+                        </div>
+                        <div class="modalBtn">
+                            <button>suggest here</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-right">
+                <div class="event-link">
+                    <div class="event" id="event1">
+                        <div class="event-img">
+                            <img src="imgs/giving.jpg" alt="friendsgiving event">
+                        </div>
+                        <div class="event-desc">
+                            <div class="event-title">
+                                <h2>FRIENDSGIVING 🍴</h2>
+                            </div>
+                            <div class="event-blurb">
+                                <p>Event description:<br>
+                                    Join us for a cozy evening of good food, 
+                                    laughter, and community! Bring a dish to share (or just yourself!) 
+                                    and celebrate the season with friends old and new. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="event-link">
+                    <div class="event" id="event2">
+                        <div class="event-img">
+                            <img src="imgs/game2.jpg" alt="community game night">
+                        </div>
+                        <div class="event-desc">
+                            <div class="event-title">
+                                <h2>COMMUNITY GAME NIGHT 🧩 </h2>
+                            </div>
+                            <div class="event-blurb">
+                                <p>Event description:<br>
+                                    Ready for some friendly competition? 
+                                    Come hang out for a night of board games, card battles, and video game fun.
+                                    Bring your favorite game or hope into one we’ve got waiting!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-link">
+                    <div class="event" id="event3">
+                        <div class="event-img">
+                            <img src="imgs/fooddrive1.jpg" alt="food drive">
+                        </div>
+                        <div class="event-desc">
+                            <div class="event-title">
+                                <h2>FOOD DRIVE 🥫</h2>
+                            </div>
+                            <div class="event-blurb">
+                                <p>Event description:<br>
+                                    We’re collecting non-perishable food items to support local 
+                                    families in need this season. Every can, box, and bag helps. 
+                                    Drop off your donations and help spread a little kindness. One meal at a time.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-link">
+                    <div class="event" id="event4">
+                        <div class="event-img">
+                            <img src="imgs/hike.jpg" alt="nature hike">
+                        </div>
+                        <div class="event-desc">
+                            <div class="event-title">
+                                <h2>NATURE HIKE 🥾</h2>
+                            </div>
+                            <div class="event-blurb">
+                                <p>Event description:<br>
+                                    Lace up your shoes, and join us for a refreshing hike 
+                                    through the trails!All experience levels welcome. 
+                                    Just bring water, good shoes, and good vibes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="myModal" class="modal">
+
+                <!-- Modal content -->
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    
+                    <div class="modal-spacing">
+                        <h1>SUGGEST AN EVENT</h1>
+                        <form autocomplete="on">
+                            <div class="form-name">
+                                <br>
+                                <label for="user">Tell Us Your Name: </label>
+                                <input type="text" id="user" name="user" required>
+                            </div>
+                            <div class="form-email">
+                                <br>
+                                <label for="email">What's Your Email:</label>
+                                <input type="email" id="email" name="email"  >
+                            </div>
+                            <div class="form-suggestion">
+                                <br>
+                                <label for="comment">Tell us all about this awesome event you have in mind:</label>
+                                <textarea name="comment"></textarea>
+                            </div>
+
+                            <div class="formBtn">
+                                <input id="subBtn" type="submit" value="send it! ✈">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- alert popup -->
+            <div class="hidden" id="alert-modal">
+                <span id="alert-close">&times;</span>
+                <h2> Suggestion Received Sucessfully</h2>
+                <p id="alertText"></p>
+            </div>
+            
+        </div>
+    </div>
+
+
+</body>
+
+</html>
